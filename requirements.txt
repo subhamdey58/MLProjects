@@ -1,0 +1,13 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+ipykernel
+flask
+streamlit
+imblearn
+openpyxl
+statsmodels
+plotly
+-e .
