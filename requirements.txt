@@ -12,4 +12,5 @@ statsmodels
 plotly
 catboost
 xgboost
+dill
 #-e .
