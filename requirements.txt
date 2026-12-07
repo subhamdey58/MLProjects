@@ -5,12 +5,8 @@ matplotlib
 seaborn
 ipykernel
 flask
-streamlit
-imblearn
-openpyxl
-statsmodels
 plotly
 catboost
 xgboost
 dill
--e .
+#-e .
